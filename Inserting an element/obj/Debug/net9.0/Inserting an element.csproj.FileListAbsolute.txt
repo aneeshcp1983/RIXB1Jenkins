@@ -1,0 +1,14 @@
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\bin\Debug\net9.0\Inserting an element.exe
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\bin\Debug\net9.0\Inserting an element.deps.json
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\bin\Debug\net9.0\Inserting an element.runtimeconfig.json
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\bin\Debug\net9.0\Inserting an element.dll
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\bin\Debug\net9.0\Inserting an element.pdb
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\Inserting an element.GeneratedMSBuildEditorConfig.editorconfig
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\Inserting an element.AssemblyInfoInputs.cache
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\Inserting an element.AssemblyInfo.cs
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\Inserting an element.csproj.CoreCompileInputs.cache
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\Inserting an element.dll
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\refint\Inserting an element.dll
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\Inserting an element.pdb
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\Inserting an element.genruntimeconfig.cache
+D:\RIX_Tech\C#_Dev\C#_Dev Data Structure\Inserting an element\obj\Debug\net9.0\ref\Inserting an element.dll
